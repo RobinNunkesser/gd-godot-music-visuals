@@ -1,0 +1,14 @@
+# Godot
+.godot/
+*.translation
+
+# OS
+.DS_Store
+
+# Generated large media / QA artifacts
+renders/*.mp4
+renders/*.avi
+renders/*.webm
+renders/*.mov
+qa_shots/
+assets/audio/*.wav
